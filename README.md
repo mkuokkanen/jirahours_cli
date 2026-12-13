@@ -6,7 +6,7 @@ An overengineered python script to move hours from CSV to Jira.
 
 ### Requirements
 
-* Python 3.14
+* Python 3.15
 * Poetry
 
 ### Installation

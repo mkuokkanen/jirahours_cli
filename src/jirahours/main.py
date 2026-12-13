@@ -6,10 +6,10 @@ import click
 from dotenv import load_dotenv
 
 from jirahours.submitter.base import Submitter
-from jirahours.submitter.jira import JiraSubmitter
 from jirahours.timesheet.base import Timesheet, Worklog
 from jirahours.timesheet.stdlib.timesheet import StdlibTimesheet
 from jirahours.visualizer import console
+lazy from jirahours.submitter.jira import JiraSubmitter
 
 
 @click.group()
